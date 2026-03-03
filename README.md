@@ -2,15 +2,10 @@
 
 A production-ready Task Management System built with **Node.js + TypeScript + Express + Prisma + PostgreSQL** (backend) and **Next.js 14 App Router + Tailwind CSS** (frontend).
 
-## Live Deployment
----
-Live Application (Frontend)
+## Live Deployment - Live Application (Frontend)
+```
 https://task-manager-cyan-nine-52.vercel.app/
----
----
-Backend API (Render)
-https://taskmanager-1-gy1o.onrender.com/
----
+```
 
 ---
 
