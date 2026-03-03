@@ -2,9 +2,18 @@
 
 A production-ready Task Management System built with **Node.js + TypeScript + Express + Prisma + PostgreSQL** (backend) and **Next.js 14 App Router + Tailwind CSS** (frontend).
 
+## Live Deployment
+---
+Live Application (Frontend)
+https://task-manager-cyan-nine-52.vercel.app/
+
+Backend API (Render)
+https://taskmanager-1-gy1o.onrender.com/
 ---
 
-## 📁 Project Structure
+---
+
+## Project Structure
 
 ```
 TaskManager/
@@ -14,7 +23,7 @@ TaskManager/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Node.js 18+
@@ -23,7 +32,7 @@ TaskManager/
 
 ---
 
-## ⚙️ Backend Setup
+## Backend Setup
 
 ### 1. Navigate & install
 ```bash
@@ -68,7 +77,7 @@ GET http://localhost:5000/health
 
 ---
 
-## 🌐 Frontend Setup
+## Frontend Setup
 
 ### 1. Navigate & install
 ```bash
@@ -90,7 +99,7 @@ npm run dev
 
 ---
 
-## 🔌 API Reference
+## API Reference
 
 ### Auth Endpoints
 | Method | Endpoint         | Auth? | Description          |
@@ -111,13 +120,13 @@ npm run dev
 | PATCH  | /tasks/:id/toggle     | Toggle PENDING ↔ COMPLETED           |
 
 ### Query params for GET /tasks
-- `?page=1&limit=10` — Pagination
+- `?page=1&limit=9` — Pagination
 - `?status=PENDING` or `?status=COMPLETED` — Filter by status
 - `?search=keyword` — Search by title
 
 ---
 
-## 🏗 Architecture
+## Architecture
 
 ### Backend (MVC)
 ```
@@ -142,7 +151,7 @@ Routes → Controllers → Services → Prisma ORM → PostgreSQL
 
 ---
 
-## 📦 Production Build
+## Production Build
 
 ### Backend
 ```bash
